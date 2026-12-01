@@ -1,1 +1,1 @@
-package com.digitalbase.ticketing.enums;public enum ProductStatus {    ACTIVE,    INACTIVE,    EXPIRING_SOON,    EXPIRED,    UPCOMING,    DISABLED}
+package com.digitalbase.ticketing.enums;public enum ProductStatus {    ACTIVE,    INACTIVE,    NO_HOURS_LEFT,    EXPIRING_SOON,    EXPIRED,    UPCOMING,    DISABLED}

@@ -1,0 +1,1 @@
+package com.digitalbase.ticketing.dto;import lombok.Builder;import lombok.Data;@Data@Builderpublic class CompanyProductDropdownDto {    private Long clientProductId;    private Long productId;    private String productName;    private String status;}
