@@ -1,1 +1,1 @@
-package com.digitalbase.ticketing.enums;public enum Priority {    LOW,    MEDIUM,    HIGH,    CRITICAL}
+package com.digitalbase.ticketing.enums;public enum Priority {    UNSET,    LOW,    MEDIUM,    HIGH,    CRITICAL}
