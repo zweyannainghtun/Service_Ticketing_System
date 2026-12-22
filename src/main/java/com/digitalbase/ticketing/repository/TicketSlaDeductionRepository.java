@@ -1,0 +1,1 @@
+package com.digitalbase.ticketing.repository;public class TicketSlaDeductionRepository {}

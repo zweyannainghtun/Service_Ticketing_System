@@ -1,1 +1,1 @@
-package com.digitalbase.ticketing.enums;public enum TeamType {    BACKEND,    FRONTEND,    SUPPORT}
+package com.digitalbase.ticketing.enums;public enum TeamType {    BACKEND,    FRONTEND,    MOBILE,    SERVICE_ADMIN,    DESIGNER,    WEB,    SUPPORT}

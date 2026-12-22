@@ -1,0 +1,1 @@
+package com.digitalbase.ticketing.enums;public enum SlaDeductionType {    INITIAL_WORK,   // Standard SLA deduction on first cycle    EXTRA_TIME,     // Approved extra minutes beyond initial estimate    REOPEN_WORK,    // SLA deduction during a reopened cycle (cycle >= 1)    MANUAL_REFUND   // Admin refund or adjustment (stored as negative minutes)}

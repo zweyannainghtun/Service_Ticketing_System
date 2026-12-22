@@ -1,0 +1,1 @@
+package com.digitalbase.ticketing.enums;public enum SlaPoolType {    PLAN_POOL,          // Deducted from ClientProductPlan.availableMinutes    ADDITIONAL_BALANCE, // Deducted from ClientProduct.additionalMinutesBalance    OVERAGE             // Recorded against ClientProductPlan.overageMinutes}
