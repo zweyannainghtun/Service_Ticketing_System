@@ -1,0 +1,1 @@
+package com.digitalbase.ticketing.service;import com.digitalbase.ticketing.dto.AdminStaffDtos.DeveloperDetailResponse;public interface AdminStaffService {    DeveloperDetailResponse getDeveloperDetail(Long staffId, String startDate, String endDate, Integer year);}
