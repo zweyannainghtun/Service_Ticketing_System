@@ -1,0 +1,1 @@
+package com.digitalbase.ticketing.dto;import com.digitalbase.ticketing.enums.PlanStatus;import lombok.AllArgsConstructor;import lombok.Data;import lombok.NoArgsConstructor;@Data@NoArgsConstructor@AllArgsConstructorpublic class PlanStatusUpdateRequest {    private PlanStatus status;}

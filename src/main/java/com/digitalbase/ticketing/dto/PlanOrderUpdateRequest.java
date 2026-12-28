@@ -1,0 +1,1 @@
+package com.digitalbase.ticketing.dto;import lombok.AllArgsConstructor;import lombok.Data;import lombok.NoArgsConstructor;import java.util.List;@Data@NoArgsConstructor@AllArgsConstructorpublic class PlanOrderUpdateRequest {    private List<Long> planIds; // Ordered list of ProductPlan IDs from top (#1) to bottom}
